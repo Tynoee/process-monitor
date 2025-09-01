@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1756691766 source:c:\users\admin\desktop\process\main.c
+	"include/process.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1756691766 c:\users\admin\desktop\process\include\process.h
+
